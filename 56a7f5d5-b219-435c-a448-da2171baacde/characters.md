@@ -2,12 +2,25 @@
 title: 登场角色
 description: Alice In Cradle 登场角色
 published: true
-date: '2026-11-30T03:40:20.489Z'
+date: '2026-11-30T05:58:04.963Z'
 tags:
   - gameplay
 editor: markdown
 dateCreated: '2024-02-12T12:03:38.257Z'
 ---
+
+<!-- page style define-->
+<style>
+.character-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center
+}
+.character-header .character-title {
+  text-align: center;
+  flex: 1
+}
+</style>
 
 > 该游戏尚处于开发阶段，最终角色介绍请以成品为准。
 {.is-info}
