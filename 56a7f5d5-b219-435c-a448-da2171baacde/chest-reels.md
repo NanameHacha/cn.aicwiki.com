@@ -19,15 +19,15 @@ dateCreated: '2024-01-29T18:00:41.508Z'
 
 宝箱按照颜色可以被分为以下几类：
 
-- <font color=#B61158>水果</font>：「水果1」、「水果2」
-- <font color=#CFBB69>谷物</font>：「谷物1」、「谷物+」、「甜蔬1」、「甜蔬2」
-- <font color=#8B857D>素材</font>：「素材」、「素材+」、「素材++」
-- <font color=#40505A>矿石</font>：「矿石1」、「矿石2」、「矿石3」、「矿石+」
-- <font color=#43B82C>蔬菜</font>：「绿色蔬菜1」、「红黄色蔬菜1」、「各类蔬菜1」、「蘑菇1」、「蘑菇+」
-- <font color=#369C5C>香草</font>：「香草1」、「香草2」
-- <font color=#611A8A>肉类</font>：「肉类1」、「肉类+」
-- <font color=#5C3DF8>宝石</font>：「煤炭1」、「火药1」、「宝石1」、「宝石+」
-- <font color=#794C4C>魔族</font>：「毒水1」、「魔族素材1」、「魔族素材2」、「魔族素材3」、「魔族素材4」
+- <span style="color:#B61158">水果</span>：「水果1」、「水果2」
+- <span style="color:#CFBB69">谷物</span>：「谷物1」、「谷物+」、「甜蔬1」、「甜蔬2」
+- <span style="color:#8B857D">素材</span>：「素材」、「素材+」、「素材++」
+- <span style="color:#40505A">矿石</span>：「矿石1」、「矿石2」、「矿石3」、「矿石+」
+- <span style="color:#43B82C">蔬菜</span>：「绿色蔬菜1」、「红黄色蔬菜1」、「各类蔬菜1」、「蘑菇1」、「蘑菇+」
+- <span style="color:#369C5C">香草</span>：「香草1」、「香草2」
+- <span style="color:#611A8A">肉类</span>：「肉类1」、「肉类+」
+- <span style="color:#5C3DF8">宝石</span>：「煤炭1」、「火药1」、「宝石1」、「宝石+」
+- <span style="color:#794C4C">魔族</span>：「毒水1」、「魔族素材1」、「魔族素材2」、「魔族素材3」、「魔族素材4」
 
 ## 宝箱掉落与劣化
 

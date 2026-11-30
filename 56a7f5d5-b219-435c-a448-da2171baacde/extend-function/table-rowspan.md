@@ -65,7 +65,7 @@ dateCreated: '2024-01-29T18:45:02.560Z'
 
 **Excel中的样式使用(对实际渲染)**
 
-颜色: `<font color=颜色代码/srgb代码>样例文本</font>`
+颜色: `<span style="color:颜色代码/srgb代码">样例文本</span>`
 颜色代码与萌娘百科一致，支持 `red/green/orange` 等
 srgb代码则为 `#******` 格式，例如天蓝色 `#66ccff`
 

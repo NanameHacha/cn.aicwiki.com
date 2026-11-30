@@ -19,17 +19,17 @@ dateCreated: '2024-01-29T18:17:50.485Z'
 
 | 图标 | 名称 | 描述 |
 | - | - | - |
-|  | 濒死 | <font color="#FF729F">【HP 低于最大 HP 的 15%】</font>HP为 0 时将失去行动能力。 |
-| ![](/assets/icons/abnormality/mp-reduce.png =32x){ .buff-icon } | 枯竭 | <font color="#FF729F">【MP 低于最大 MP 的 15%】</font>无法奔跑或进行闪避。 |
-|  | 无法战斗 | <font color="#FF729F">【HP 为 0】</font>在魔物们心满意足之前，请耐心等待吧。<font color="#FF729F">长按<kbd>X</kbd>放弃…</font> |
+|  | 濒死 | <span style="color:#FF729F">【HP 低于最大 HP 的 15%】</span>HP为 0 时将失去行动能力。 |
+| ![](/assets/icons/abnormality/mp-reduce.png =32x){ .buff-icon } | 枯竭 | <span style="color:#FF729F">【MP 低于最大 MP 的 15%】</span>无法奔跑或进行闪避。 |
+|  | 无法战斗 | <span style="color:#FF729F">【HP 为 0】</span>在魔物们心满意足之前，请耐心等待吧。<span style="color:#FF729F">长按<kbd>X</kbd>放弃…</span> |
 | ![](/assets/icons/abnormality/sexercise_1.png =32x){ .buff-icon } | 催淫 | 兴奋度变得更容易上升。能略微防止 MP 计量槽的破裂。 |
 | ![](/assets/icons/abnormality/sexercise_2.png =32x){ .buff-icon } | 催淫 Lv.2 | 在高潮并恢复冷静前都无法解除。受到性攻击时更容易产生显著的兴奋度上升。有更大的概率产生「欲火中烧」状态，且状态发生后立即进入自慰状态。 |
 | ![](/assets/icons/abnormality/shamed.png =32x){ .buff-icon } | 羞耻 | 因为羞耻导致精神难以集中。虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 |
 |  | 羞耻（魔力流失） | 因为羞耻导致精神难以集中。虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 |
 | ![](/assets/icons/abnormality/shamed.png =32x){ .buff-icon } | 羞耻（濡湿） | 内裤弄脏了……虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 |
-| ![](/assets/icons/abnormality/shamed_ep.png =32x){ .buff-icon } | 羞耻（兴奋） | <font color="#FF729F">【兴奋率在 50% 以上】</font>无法抑制住性兴奋……虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 |
+| ![](/assets/icons/abnormality/shamed_ep.png =32x){ .buff-icon } | 羞耻（兴奋） | <span style="color:#FF729F">【兴奋率在 50% 以上】</span>无法抑制住性兴奋……虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 |
 | ![](/assets/icons/abnormality/egged-1.png =32x){ .buff-icon } | 怀卵 | 子宫中怀有魔物的卵。魔法攻击力略微上升，但会降低咏唱速度和普通攻击力。会对魔法的咏唱和「魔法霰弹」产生反应，并吸收 MP。非战斗状态时可自行取出。 |
-| ![](/assets/icons/abnormality/egged-2.png =32x){ .buff-icon } | 怀卵 Lv.2 | <font color="#FF729F">【卵填充 70% 以上的 MP 计量槽】</font>兴奋度变得更容易上升。MP 计量槽变得非常容易破裂。产卵时的排出时间增加一倍。卵会自动排出。 |
+| ![](/assets/icons/abnormality/egged-2.png =32x){ .buff-icon } | 怀卵 Lv.2 | <span style="color:#FF729F">【卵填充 70% 以上的 MP 计量槽】</span>兴奋度变得更容易上升。MP 计量槽变得非常容易破裂。产卵时的排出时间增加一倍。卵会自动排出。 |
 |  | 产卵 | 魔物的卵孵化，并向子宫外排出。该状态结束之前无法行动。 |
 |  | 无法产卵 | 产道中塞满了异物，似乎无法将魔物的卵排出。 |
 |  | 吞食 | 被吞入魔物体内。进行抵抗，或者等待魔物自行吐出。 |
@@ -37,7 +37,7 @@ dateCreated: '2024-01-29T18:17:50.485Z'
 | ![](/assets/icons/abnormality/burned.png =32x){ .buff-icon } | 燃烧 | 衣服着火了。等待其自然熄灭、或者通过接触水解除。 |
 | ![](/assets/icons/abnormality/confuse-1.png =32x){ .buff-icon } | 混乱 | 方向键的操控效果颠倒。 |
 | ![](/assets/icons/abnormality/confuse-2.png =32x){ .buff-icon } | 混乱 Lv.2 | 显示 HP、MP 的界面变得不可见。 |
-| ![](/assets/icons/abnormality/confuse-3.png =32x){ .buff-icon } | 混乱 Lv.3 | <font color="#FF2B79">状态页面和物品页面的文字变成乱码。</font> |
+| ![](/assets/icons/abnormality/confuse-3.png =32x){ .buff-icon } | 混乱 Lv.3 | <span style="color:#FF2B79">状态页面和物品页面的文字变成乱码。</span> |
 | ![](/assets/icons/abnormality/paralysis-1.png =32x){ .buff-icon } | 麻痹 | （仅在战斗中）身体偶尔会因麻痹而产生短暂硬直。 |
 | ![](/assets/icons/abnormality/paralysis-2.png =32x){ .buff-icon } | 麻痹 Lv.2 | <font style="opacity:0.5">效果增强。</font> |
 | ![](/assets/icons/abnormality/paralysis-3.png =32x){ .buff-icon } | 麻痹 Lv.3 | 无法进行奔跑和闪避。此状态会持续到战斗结束。 |
@@ -97,7 +97,7 @@ M2SerLis_ATK_DEF_UPDOWN.init()
 | ![](/assets/icons/abnormality/sexercise-fear-2.png =32x){ .buff-icon } | 怯懦 Lv.2 | <font style="opacity:0.5">效果增强。</font> | 催淫 Lv.2 |
 | ![](/assets/icons/abnormality/shamed-fear.png =32x){ .buff-icon } | 羞耻 | 因为羞耻导致精神难以集中。虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 | 羞耻 |
 | ![](/assets/icons/abnormality/shamed-fear.png =32x){ .buff-icon } | 羞耻（濡湿） | 内裤弄脏了……虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 | 羞耻（濡湿） |
-| ![](/assets/icons/abnormality/shamed-ep-fear.png =32x){ .buff-icon } | 战栗 | <font color="#FF729F">【恐惧值在 50% 以上】</font>因恐惧而导致精神难以集中。虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 | 羞耻（兴奋） |
+| ![](/assets/icons/abnormality/shamed-ep-fear.png =32x){ .buff-icon } | 战栗 | <span style="color:#FF729F">【恐惧值在 50% 以上】</span>因恐惧而导致精神难以集中。虽然在和敌人接触时更不容易摔倒，但在咏唱时受到攻击则更容易散落魔力。 | 羞耻（兴奋） |
 | ![](/assets/icons/abnormality/orgasm-after-fear-1.png =32x){ .buff-icon } | 斗志萎靡 | 因过度恐惧而导致行动受限。无法进行奔跑、且移动速度减慢。稍微防止 MP 计量槽的破裂。降低魔力的恢复效率。 | 恍惚 |
 | ![](/assets/icons/abnormality/orgasm-after-fear-2.png =32x){ .buff-icon } | 斗志萎靡 Lv.2 | <font style="opacity:0.5">效果增强。</font> | 恍惚 Lv.2 |
 { .table-buff }

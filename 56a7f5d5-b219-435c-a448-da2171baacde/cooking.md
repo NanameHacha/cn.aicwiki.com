@@ -51,33 +51,33 @@ dateCreated: '2024-05-11T09:16:03.298Z'
 
 | 效果 | 属性值上限 |
 | --- | --- |
-| 增加最大HP | <font color=red>-100%</font> ~ +100% |
-| 增加最大MP | <font color=red>-100%</font> ~ +100% |
-| 使用魔法后散落的魔力更不容易被敌人回收 | <font color=red>-88%</font> ~ +88% |
-| 强化护盾 | <font color=red>-10%</font> ~ +10% |
-| 物理攻击力与魔法霰弹攻击力 | <font color=red>-75%</font> ~ +75% |
-| 魔法攻击力与魔法霰弹攻击力 | <font color=red>-100%</font> ~ +100% |
-| MP不足时的魔法攻击力 | <font color=red>-66%</font> ~ +66% |
-| 增加轻攻击可夺取的魔力总量 | <font color=red>-100%</font> ~ +100% |
-| 闪避，跌倒起身的无敌时间延长 | <font color=red>-88%</font> ~ +88% |
-| 被束缚时所受HP伤害 | <font color=red>+100%</font> ~ -75% |
-| 被束缚时所受MP伤害 | <font color=red>+100%</font> ~ -75% |
-| 受毒雾效果影响 | <font color=red>+90%</font> ~ -90% |
-| 束缚挣脱能力 | <font color=red>-100%</font> ~ +100% |
-| 所受火焰伤害 | <font color=red>+100%</font> ~ -75% |
-| 所受电击伤害 | <font color=red>+100%</font> ~ -75% |
-| 异常状态的持续时间 | <font color=red>+1500%</font> ~ -50% |
-| 更容易跌倒 | <font color=red>+100%</font> ~ -100% |
-| MP耗尽状态下的咏唱速度 | <font color=red>-964%</font> ~ +964% |
-| 宝箱转轮速度 | <font color=red>+100%</font> ~ -100% |
-| 异常状态抗性 | <font color=red>-75%</font> ~ +75% |
-| 咏唱中受击时魔力丧失量变化 | <font color=red>+100%</font> ~ -100% |
-| 咏唱速度 | <font color=red>-100%</font> ~ +100% |
-| MP计量槽破裂难度 | <font color=red>-100%</font> ~ +100% |
-| 冻结伤害 | <font color=red>+100%</font> ~ -75% |
-| 预防睡眠 | <font color=red>-100%</font> ~ +100% |
-| 防止被产卵 | <font color=red>-100%</font> ~ +100% |
-| 基准掉落率 | <font color=red>-100%</font> ~ +500% |
+| 增加最大HP | <span style="color:red">-100%</span> ~ +100% |
+| 增加最大MP | <span style="color:red">-100%</span> ~ +100% |
+| 使用魔法后散落的魔力更不容易被敌人回收 | <span style="color:red">-88%</span> ~ +88% |
+| 强化护盾 | <span style="color:red">-10%</span> ~ +10% |
+| 物理攻击力与魔法霰弹攻击力 | <span style="color:red">-75%</span> ~ +75% |
+| 魔法攻击力与魔法霰弹攻击力 | <span style="color:red">-100%</span> ~ +100% |
+| MP不足时的魔法攻击力 | <span style="color:red">-66%</span> ~ +66% |
+| 增加轻攻击可夺取的魔力总量 | <span style="color:red">-100%</span> ~ +100% |
+| 闪避，跌倒起身的无敌时间延长 | <span style="color:red">-88%</span> ~ +88% |
+| 被束缚时所受HP伤害 | <span style="color:red">+100%</span> ~ -75% |
+| 被束缚时所受MP伤害 | <span style="color:red">+100%</span> ~ -75% |
+| 受毒雾效果影响 | <span style="color:red">+90%</span> ~ -90% |
+| 束缚挣脱能力 | <span style="color:red">-100%</span> ~ +100% |
+| 所受火焰伤害 | <span style="color:red">+100%</span> ~ -75% |
+| 所受电击伤害 | <span style="color:red">+100%</span> ~ -75% |
+| 异常状态的持续时间 | <span style="color:red">+1500%</span> ~ -50% |
+| 更容易跌倒 | <span style="color:red">+100%</span> ~ -100% |
+| MP耗尽状态下的咏唱速度 | <span style="color:red">-964%</span> ~ +964% |
+| 宝箱转轮速度 | <span style="color:red">+100%</span> ~ -100% |
+| 异常状态抗性 | <span style="color:red">-75%</span> ~ +75% |
+| 咏唱中受击时魔力丧失量变化 | <span style="color:red">+100%</span> ~ -100% |
+| 咏唱速度 | <span style="color:red">-100%</span> ~ +100% |
+| MP计量槽破裂难度 | <span style="color:red">-100%</span> ~ +100% |
+| 冻结伤害 | <span style="color:red">+100%</span> ~ -75% |
+| 预防睡眠 | <span style="color:red">-100%</span> ~ +100% |
+| 防止被产卵 | <span style="color:red">-100%</span> ~ +100% |
+| 基准掉落率 | <span style="color:red">-100%</span> ~ +500% |
 
 </details>
 
