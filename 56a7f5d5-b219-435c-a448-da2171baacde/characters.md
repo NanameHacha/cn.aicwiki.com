@@ -2,7 +2,7 @@
 title: 登场角色
 description: Alice In Cradle 登场角色
 published: true
-date: '2026-11-30T05:58:04.963Z'
+date: '2026-11-30T06:02:10.557Z'
 tags:
   - gameplay
 editor: markdown
@@ -130,5 +130,3 @@ dateCreated: '2024-02-12T12:03:38.257Z'
 | <div id=mepha class="character-header"><img src="/assets/characters/pixels/mepha.webp" style="height:45px"><div class="character-title">梅法・格里亚德（<ruby lang="ja">メーファ<rt>Mepha</rt></ruby>・<ruby lang="ja">グリッドヤード<rt>Gridyard</rt></ruby>）</div></div> ||
 | --- | --- |
 | <div style="width:200px;">![梅法・格里亚德](/assets/characters/other/600x-9-14-mepha-240212-234207.webp)</div> | 精灵之村武装力量 “<ruby>述命者军<rt>LifeTeller Army</rt></ruby>” 的队长，在精灵之村出生长大的纯血精灵。出身于中产家庭的普通精灵，凭借才华与不懈努力，最终攀升至精灵军战斗部队最高指挥官的地位。<br><br>塌方发生后，负责看守被收起的、连接小恶魔之丘与酸液巨树的大吊桥。随着清除瓦砾和爆破障碍物的工作顺利进行，回到述命者军中追捕出没于格拉提亚郊外的大型魔族，在诺艾儿将其击退后与其结识。<br><br>希望有朝一日与诺艾儿在精灵之村相会。<span class="spoiler">然而由于柯涅尔一家几乎都被禁止进入精灵之村，这一愿望似乎不能实现。</span> |
-
-<!-- page update test -->
