@@ -2,7 +2,7 @@
 title: 简体中文百科
 description: Alice in Cradle 简体中文百科 - 由社区编辑者编写
 published: true
-date: '2026-12-02T05:57:51.109Z'
+date: '2026-12-07T06:34:54.515Z'
 tags:
   - index
 editor: markdown
@@ -47,12 +47,3 @@ dateCreated: '2024-01-29T14:45:09.477Z'
   - 充电表情包：于B站[@AliceInCradle官方](https://space.bilibili.com/3493078251866300)处加入包月充电6元档及以上即可使用
   - 装扮表情包：于B站购买特定装扮套装后即可使用
     - [Alice In Cradle 格拉提亚](https://www.bilibili.com/h5/mall/suit/detail?navhide=1&id=217831701)
-- QQ（由于腾讯QQ平台原因，目前仅iOS/iPadOS客户端可正常购买）：
-<details>
-  <summary>查看 QQ表情包 信息</summary>
-  <ul>
-  <li><a href="https://zb.vip.qq.com/hybrid/emoticonmall/detail?id=238796" class="is-external-link">AIC</a></li>
-  <li><a href="https://zb.vip.qq.com/hybrid/emoticonmall/detail?id=238966" class="is-external-link">AIC02</a><br>
-  <img src="https://cdn.sa.net/2024/05/25/Gt49iIV6FK7rNjn.webp" alt="aicqqs.webp"></li>
-  </ul>
-</details>
