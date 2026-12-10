@@ -2,17 +2,12 @@
 title: 简体中文百科
 description: Alice in Cradle 简体中文百科 - 由社区编辑者编写
 published: true
-date: '2026-12-07T06:34:54.515Z'
+date: '2026-12-10T04:44:06.146Z'
 tags:
   - index
 editor: markdown
 dateCreated: '2024-01-29T14:45:09.477Z'
 ---
-
-<!-- 此页用于引用的图片/链接 -->
-[ci-en]: https://ci-en.dlsite.com/creator/12611
-[官网]: https://aliceincradle.com
-[中文官网]: https://cn.aliceincradle.com
 
 > 本网站中2023年10月2日前内容已取得原百科中编辑者同意（未成功取得联系的部分已删除），[点击此处了解详情](https://t.bilibili.com/847892334568800257)。2023年10月2日后修改/新增内容版权归内容编辑者所有，在引用本站内容时应当标明出处，且在未得到对应内容编辑者授权前不得搬运内容至其他Wiki。
 {.is-info}
@@ -23,7 +18,7 @@ dateCreated: '2024-01-29T14:45:09.477Z'
 
 <img style="float: right;" src="/assets/hello.png"/>《**<ruby style="color: #b47f4d;">Alice<rt>アリス</rt>&nbsp;in<rt>イン</rt>&nbsp;Cradle<rt>クレイドル</rt></ruby>**》是一款由<a href="https://twitter.com/hinayua_r18" target="_blank" style="color: #56bcf9;" lang="ja">ひなゆあ</a>、<a href="https://twitter.com/HashinoMizuha" target="_blank" style="color: #f6c5cb;" lang="ja">橋野みずは</a>开发的轻度Ryona类银河恶魔城游戏，目前正在制作中。
 
-游戏不定期在 [ci-en]、[官网]和[中文官网]进行免费的试玩版发布，目前最新的试玩版本为 <code id="aic_zip_verdis_global_windows">Loading</code>。
+游戏不定期在 [ci-en](https://ci-en.dlsite.com/creator/12611)、[官网](https://aliceincradle.com)和[中文官网](https://cn.aliceincradle.com)进行免费的试玩版发布，目前最新的试玩版本为 <code id="aic_zip_verdis_global_windows">Loading</code>。
 
 本游戏由官方开发团队进行简体中文版、日文版与英文版的制作，其他语言的译本为粉丝与志愿者投稿。如无特别说明，本百科中的人名、事件、物品、魔法、地名等译名均以简体中文版为准。
 
