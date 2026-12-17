@@ -2,7 +2,7 @@
 title: 快速参考
 description: 此页面列举了所有内容和索引
 published: true
-date: '2026-11-18T12:01:05.433Z'
+date: '2026-12-17T04:15:16.605Z'
 tags:
   - index
 editor: markdown
@@ -17,6 +17,7 @@ dateCreated: '2024-01-29T19:10:30.693Z'
 - [书籍](/story/book)
 - [音乐](/music-list)
 - [版本记录](/version)
+{.links-list}
 
 ## 游戏机制
 - [魔法](/spells)
@@ -26,6 +27,7 @@ dateCreated: '2024-01-29T19:10:30.693Z'
 - [插件](/enhancers)
 - [异常状态](/effects-debuffs)
 - [冒险者公会与委托系统](/adventurer-guild)
+{.links-list}
 
 ## 物品加工
 - [合成](/crafting)
@@ -33,15 +35,18 @@ dateCreated: '2024-01-29T19:10:30.693Z'
 - [炼金](/alchemy)
 - [香薰](/aloma)
 - [鸡尾饮料](/actihol)
+{.links-list}
 
 ## 图鉴
 - [物品](/items)
 - [地图](/maps)
 - [魔族](/enemy)
 - [宝箱转轮](/chest-reels)
+{.links-list}
 
 # 游戏衍生
 - [衍生梗](/related-memes)
+{.links-list}
 
 # 相关链接
 - [官方 ci-en 账号](https://ci-en.dlsite.com/creator/12611)
@@ -50,8 +55,10 @@ dateCreated: '2024-01-29T19:10:30.693Z'
 - [ひなゆあ Twitter 账号](https://twitter.com/hinayua_r18)
 - [橋野みずは Twitter 账号](https://twitter.com/HashinoMizuha)
 - [官方 Bilibili 账号](https://space.bilibili.com/3493078251866300)
+{.links-list}
 
 # 百科编辑
 - [实用工具](/useful-tools)
 - [扩展语法](/extend-function)
 - [模板](/_tags?t=wiki-template)
+{.links-list}
