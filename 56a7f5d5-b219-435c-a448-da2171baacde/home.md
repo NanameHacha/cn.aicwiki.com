@@ -2,15 +2,12 @@
 title: 简体中文百科
 description: Alice in Cradle 简体中文百科 - 由社区编辑者编写
 published: true
-date: '2026-12-10T04:44:06.146Z'
+date: '2026-12-17T04:23:19.834Z'
 tags:
   - index
 editor: markdown
 dateCreated: '2024-01-29T14:45:09.477Z'
 ---
-
-> 本网站中2023年10月2日前内容已取得原百科中编辑者同意（未成功取得联系的部分已删除），[点击此处了解详情](https://t.bilibili.com/847892334568800257)。2023年10月2日后修改/新增内容版权归内容编辑者所有，在引用本站内容时应当标明出处，且在未得到对应内容编辑者授权前不得搬运内容至其他Wiki。
-{.is-info}
 
 # Alice in Cradle
  
