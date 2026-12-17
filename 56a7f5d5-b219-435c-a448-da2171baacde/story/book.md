@@ -2,7 +2,7 @@
 title: 书籍
 description: 收录天空设施图书馆中书籍。
 published: true
-date: '2025-07-23T08:55:38.248Z'
+date: '2026-12-17T04:16:34.547Z'
 tags:
   - index
 editor: markdown
@@ -19,4 +19,5 @@ dateCreated: '2025-07-15T13:04:55.575Z'
 - [《关于魔族的生态》](/story/book/monster-ecology)
 - [《某位流浪者的报告》](/story/book/missing-persons-report)
 - [《黄金之美杜莎》](/story/book/medusas-light)
+{.links-list}
 <!-- 等待填坑 -->
