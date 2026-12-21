@@ -2,7 +2,7 @@
 title: 简体中文百科
 description: Alice in Cradle 简体中文百科 - 由社区编辑者编写
 published: true
-date: '2026-12-17T04:23:19.834Z'
+date: '2026-12-21T07:57:48.775Z'
 tags:
   - index
 editor: markdown
@@ -19,11 +19,11 @@ dateCreated: '2024-01-29T14:45:09.477Z'
 
 本游戏由官方开发团队进行简体中文版、日文版与英文版的制作，其他语言的译本为粉丝与志愿者投稿。如无特别说明，本百科中的人名、事件、物品、魔法、地名等译名均以简体中文版为准。
 
-如需快速了解本 Wiki 的所有内容，请见[快速参考](/nav)。
-
-游戏基本操作说明请见[操作说明](/home/control-guide)。
-游戏存档目录说明请见[存档说明](/home/saves-guide)
-百科完整修改/更新历史见[GitHub 仓库](https://github.com/NanameHacha/cn.aicwiki.com)
+- [:mdi:navigation-variant: 快速了解本 Wiki 的所有内容](/nav)
+- [:mdi:gamepad: 游戏基本操作说明](/home/control-guide)
+- [:mdi:folder: 游戏存档目录](/home/saves-guide)
+- [:mdi:history: 百科完整修改/更新历史(:mdi:github: GitHub 仓库)](https://github.com/NanameHacha/cn.aicwiki.com)
+{.links-list}
 
 # 内容讨论与问题反馈
 请加入 [Alice in Cradle Discord](https://go.aliceincradle.com/discord) 后访问 `wiki-discussion` 频道。
