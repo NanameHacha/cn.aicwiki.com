@@ -2,7 +2,7 @@
 title: 简体中文百科
 description: Alice in Cradle 简体中文百科 - 由社区编辑者编写
 published: true
-date: '2026-12-21T08:01:45.762Z'
+date: '2026-12-21T08:20:59.549Z'
 tags:
   - index
 editor: markdown
@@ -30,7 +30,8 @@ dateCreated: '2024-01-29T14:45:09.477Z'
 
 # 相关内容
 ## 周边
-[【查看官方周边详细信息】](https://docs.nanamehacha.dev/zh-CN/aliceincradle/merch){target=_blank}
+- [:mdi:link: 查看官方周边详细信息](https://docs.nanamehacha.dev/cn/aliceincradle/merch){target=_blank}
+{.links-list}
 
 ## 表情包
 - Discord：请在 Discord 频道内购买
