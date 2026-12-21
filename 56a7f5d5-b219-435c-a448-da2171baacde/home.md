@@ -2,7 +2,7 @@
 title: 简体中文百科
 description: Alice in Cradle 简体中文百科 - 由社区编辑者编写
 published: true
-date: '2026-12-21T07:57:48.775Z'
+date: '2026-12-21T08:01:45.762Z'
 tags:
   - index
 editor: markdown
@@ -22,20 +22,20 @@ dateCreated: '2024-01-29T14:45:09.477Z'
 - [:mdi:navigation-variant: 快速了解本 Wiki 的所有内容](/nav)
 - [:mdi:gamepad: 游戏基本操作说明](/home/control-guide)
 - [:mdi:folder: 游戏存档目录](/home/saves-guide)
-- [:mdi:history: 百科完整修改/更新历史(:mdi:github: GitHub 仓库)](https://github.com/NanameHacha/cn.aicwiki.com)
+- [:mdi:history: 百科完整修改/更新历史(:mdi:github: GitHub 仓库)](https://github.com/NanameHacha/cn.aicwiki.com){target=_blank}
 {.links-list}
 
 # 内容讨论与问题反馈
-请加入 [Alice in Cradle Discord](https://go.aliceincradle.com/discord) 后访问 `wiki-discussion` 频道。
+请加入 [Alice in Cradle Discord](https://go.aliceincradle.com/discord){target=_blank} 后访问 `wiki-discussion` 频道。
 
 # 相关内容
 ## 周边
-[【查看官方周边详细信息】](https://docs.nanamehacha.dev/zh-CN/aliceincradle/merch)
+[【查看官方周边详细信息】](https://docs.nanamehacha.dev/zh-CN/aliceincradle/merch){target=_blank}
 
 ## 表情包
 - Discord：请在 Discord 频道内购买
-- Line：[StickerShop](https://store.line.me/stickershop/product/25649586)
-- BiliBili
-  - 充电表情包：于B站[@AliceInCradle官方](https://space.bilibili.com/3493078251866300)处加入包月充电6元档及以上即可使用
-  - 装扮表情包：于B站购买特定装扮套装后即可使用
-    - [Alice In Cradle 格拉提亚](https://www.bilibili.com/h5/mall/suit/detail?navhide=1&id=217831701)
+- Line：[StickerShop](https://store.line.me/stickershop/product/25649586){target=_blank}
+- 哔哩哔哩(bilibili)
+  - 充电表情包：于哔哩哔哩[@AliceInCradle官方](https://space.bilibili.com/3493078251866300){target=_blank}处加入包月充电6元档及以上即可使用
+  - 装扮表情包：于哔哩哔哩购买特定装扮套装后即可使用
+    - [Alice In Cradle 格拉提亚](https://www.bilibili.com/h5/mall/suit/detail?navhide=1&id=217831701){target=_blank}
